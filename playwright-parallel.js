@@ -101,7 +101,7 @@ const capabilities = [
     'LT:Options': {
       'platform': 'MacOS Ventura',
       'build': 'Playwright With Parallel Build',
-      'name': 'Playwright Sample Test on Windows 8 - MicrosoftEdge',
+      'name': 'Playwright Sample Test on MacOS Ventura - MicrosoftEdge',
       'user': process.env.LT_USERNAME,
       'accessKey': process.env.LT_ACCESS_KEY,
       'network': true,
